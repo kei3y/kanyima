@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyankima Women's Cooperative</title>
+
+<style>
+
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    line-height:1.6;
+}
+
+/* ================= HEADER ================= */
+header{
+    background:#1f3b4d;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* ================= HERO ================= */
+.hero{
+    height:90vh;
+    background:url('https://2017-2021.state.gov/wp-content/uploads/2020/05/Womens-Economic-Empowerment-Website-1-e1591292184244.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#27ae60;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* ================= SECTIONS ================= */
+.section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* ================= ABOUT BACKGROUND ================= */
+#about{
+    display: flex;
+    color:white;
+    position:relative;
+}
+
+#about::after{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+}
+
+.about-content{
+    color: black;
+    position:relative;
+    z-index:1;
+    max-width:800px;
+    margin:auto;
+}
+
+.about-img img{
+padding: 20px;
+border-radius: 40px;
+}
+
+/* ================= SERVICES ================= */
+#services{
+    background-color: antiquewhite;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    width:280px;
+    height: 380px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease-in-out;
+}
+
+/* service images */
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+.card p{
+    padding:0 10px 15px;
+}
+
+/* ================= GALLERY ================= */
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.gallery img{
+    width:480px;
+    height:200px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+/* ================= CONTACT ================= */
+#contact{
+    background:url('https://cdn.vectorstock.com/i/500p/87/85/hand-cursor-touch-button-get-in-touch-vector-29008785.jpg') center/cover no-repeat;
+    position:relative;
+    color:white;
+}
+
+#contact::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+    top:0;
+    left:0;
+}
+
+.contact-container{
+    position:relative;
+    z-index:1;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+}
+
+form input, form textarea{
+    margin-bottom:10px;
+    padding:10px;
+}
+
+form button{
+    padding:10px;
+    background:#27ae60;
+    color:white;
+    border:none;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background:#1f3b4d;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.btn {
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1b5e20;
+    transform: scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <div><b>Kyankima Women’s Cooperative</b></div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Empowering Women for Economic Growth</h1>
+        <p>
+            We support women through savings, training, agriculture and entrepreneurship development.
+        </p>
+        <a href="#about" class="btn">Learn More</a>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+    <div class="about-content">
+        <h2>About Us</h2> <br> <br>
+        <p>
+            Kyankima Women’s Cooperative is a community-based organization located in Uganda, <br> established with the primary aim of empowering women socially, economically, <br> and financially. The cooperative brings together women from different backgrounds, <br> especially those in rural and semi-urban areas,  <br> to work collectively toward improving their livelihoods and achieving sustainable development. <br> <br>
+
+The cooperative was founded on the belief that when women are empowered, <br> entire communities become stronger, more stable, and more productive. <br> Many women in our communities face challenges such as limited access to capital, <br> unemployment, lack of business skills, and low levels of education. <br> Kyankima Women’s Cooperative was created to address these challenges through training,<br> savings programs, and income-generating activities.
+        </p>
+        <a href="#about" class="btn">More about us</a>
+    </div>
+    <div class="about-img">
+        <img src="https://newvision-media.s3.amazonaws.com/cms/d6cd5137-592c-4d2d-a8d3-a71de85e497f.jpg">
+    </div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="section">
+    <h2>Our Services</h2> <br>
+    <h5>We offer high qaulity services to our clients</h5> <br>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://www.smeunited.eu/cache/400/800/admin/storage/_cache/de0ea05.moneycanva-0x0.png">
+            <h3>Savings Groups</h3>
+            <p>Savings Groups form the backbone <br> of Kyankima Women’s Cooperative. <br> Members contribute a fixed amount <br> of money on a weekly basis.</p>
+        </div>
+
+        <div class="card">
+            <img src="data:image/jpeg;base64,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">
+            <h3>Training</h3>
+            <p>Kyankima Women’s Cooperative  <br> provides entrepreneurship and business skills <br> development programs aimed at <br> equipping women with the<br>  knowledge and confidence to start</p>
+        </div>
+
+        <div class="card">
+            <img src="https://farmingfirst.org/wp-content/uploads/2025/09/RS25218_IMG_7021_lpr-1013x675.jpg">
+            <h3>Agriculture</h3>
+            <p>Kyankima Women’s Cooperative <br> provides agricultural support  <br>to empower women to actively <br>participate in farming and <br> food production activities</p>
+        </div>
+
+        <div class="card">
+            <img src="https://dalberg.com/wp-content/uploads/2020/06/African-women.png">
+            <h3>Market Access</h3>
+            <p>Kyankima Women’s Cooperative <br> plays an important role in <br> helping women access wider and<br> more profitable markets for their <br> products.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="section">
+    <h2>Gallery</h2> <br>
+    <h5>View some of our activities </h5> <br>
+
+    <div class="gallery">
+        <img src="https://newvision-media.s3.amazonaws.com/cms/d6cd5137-592c-4d2d-a8d3-a71de85e497f.jpg">
+        <img src="https://assetify-dai.com/projects/DRC-FPPM.jpg">
+        <img src="https://eplghana.org/wp-content/uploads/2025/10/CSOE-32-1-scaled.jpg">
+        <img src="https://borgenproject.org/wp-content/uploads/millenium-2_opt.jpg">
+        <img src="https://nascentprospects.org/wp-content/uploads/2020/10/6.jpg">
+        <img src="https://english.news.cn/20230914/2e4eb407076c4524aa0f385b3d38cf93/202309142e4eb407076c4524aa0f385b3d38cf93_CnbbeeE007026_20230914_CBMFN0A002.jpg">
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+        <form>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Message"></textarea>
+            <button class="btn">Send Message</button>
+        </form>
+
+        <div>
+            <h3>Get in Touch</h3>
+            <p>Kampala, Uganda</p>
+            <p>+256 700 000 000</p>
+            <p>info@kyankima.org</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>&copy; 2026 Kyankima Women’s Cooperative</p>
+</footer>
+
+</body>
+</html>
